@@ -1,12 +1,13 @@
-# Hi, I'm Gokce
+# Hi, I'm Gökçe
 
-I am a senior Computer Engineering student. This repository is where I keep the work I do to build my software career.
+Final-year Computer Engineering student at International Vision University, based in Staten Island, New York.
 
-## My goal
-- Find my first job in software
-- Improve my programming skills
-- Add new work here every week
+## About Me
+Through my studies, I've worked with Python, C#, SQL, HTML, CSS and PHP, and built projects including a restaurant automation system in C#. I'm currently focused on software and product development — building real projects and sharing my progress here. My long-term goal is to develop my own digital products that solve everyday problems.
 
-## What I am learning now
-- Git and GitHub
-- Algorithm practice
+## Tech I've Worked With
+Python · C# · SQL · HTML · CSS · PHP · Git & GitHub
+
+## Currently
+- Practicing algorithms and problem solving in Python
+- Building projects for my portfolio
