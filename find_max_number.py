@@ -1,7 +1,7 @@
-numbers = [3,5,1,9,22,13]
-maxNumber = Numbers[0]
+numbers = [3,7,5,12,33,2]
+max_number = numbers[0]
 for number in numbers:
-  if number > maxNumber:
-    maxNumber=number
+  if number > max_number:
+    max_number=number
 
-print(maxNumber)
+print(max_number)
