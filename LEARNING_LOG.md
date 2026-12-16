@@ -6,3 +6,4 @@
 - Learned the accumulator pattern: choose a start value, loop, update
 - Turned my max-number code into a function (def, parameter, return)
 - Debugging lesson: in Python, indentation decides what belongs where — and return ends the function the moment it runs
+- Started using Git on my own computer: clone, commit, push
